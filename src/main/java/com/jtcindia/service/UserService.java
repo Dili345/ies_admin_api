@@ -1,0 +1,14 @@
+package com.jtcindia.service;
+
+import com.jtcindia.binding.DashboardCard;
+import com.jtcindia.binding.LoginForm;
+
+public interface UserService {
+
+	public String login(LoginForm loginForm);
+
+	public boolean recoverPad(String mail);
+
+	public DashboardCard fetDashboardCard();
+
+}
