@@ -7,8 +7,8 @@ public interface UserService {
 
 	public String login(LoginForm loginForm);
 
-	public boolean recoverPad(String mail);
+	public boolean recoverPwd(String mail);
 
-	public DashboardCard fetDashboardCard();
+	public DashboardCard fetchDashboardInfo();
 
 }
